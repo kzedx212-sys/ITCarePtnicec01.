@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Kanit", "Prompt", system-ui, sans-serif;
+  --font-sans: "Prompt", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #050b09;
+  --color-forest: #081510;
+  --color-emerald-neon: #10b981;
+  --color-emerald-glow: #34d399;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050b09;
+    color: #f4f4f5;
+    font-family: "Prompt", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Kanit", "Prompt", system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  /* Subtle dark emerald scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #060e0b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(16, 185, 129, 0.25);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(16, 185, 129, 0.45);
+  }
+}
+
+/* Signature Emerald Glassmorphism & Neon Glow surfaces */
+.itc-bg {
+  background:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(16, 185, 129, 0.14), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 85% 15%, rgba(5, 150, 105, 0.10), transparent 55%),
+    linear-gradient(180deg, #050b09 0%, #07120e 50%, #040907 100%);
+}
+
+.itc-glass {
+  background: linear-gradient(145deg, rgba(12, 26, 20, 0.72), rgba(7, 16, 13, 0.84));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(16, 185, 129, 0.18);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.itc-glass-hover:hover {
+  border-color: rgba(52, 211, 153, 0.38);
+  box-shadow: 0 0 28px -8px rgba(16, 185, 129, 0.28);
+}
+
+.itc-btn-neon {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #03150e;
+  box-shadow: 0 0 24px -4px rgba(16, 185, 129, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.itc-btn-neon:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 0 32px -2px rgba(52, 211, 153, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  transform: translateY(-1px);
+}
+
+.itc-btn-neon:active {
+  transform: translateY(0);
+}
+
+.itc-input {
+  background: rgba(5, 13, 10, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  color: #f4f4f5;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.itc-input:focus {
+  outline: none;
+  border-color: rgba(52, 211, 153, 0.65);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16);
+}
+
+.itc-grid-overlay {
+  background-image:
+    linear-gradient(rgba(16, 185, 129, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 185, 129, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

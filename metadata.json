@@ -1,0 +1,6 @@
+{
+  "name": "IT Care Ptnicec",
+  "description": "ระบบแจ้งปัญหาและซ่อมบำรุงคอมพิวเตอร์ภายในวิทยาลัยการอาชีพปัตตานี พร้อมติดตามสถานะและแดชบอร์ดผู้ดูแลระบบ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
