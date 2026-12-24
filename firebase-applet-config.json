@@ -1,11 +1,11 @@
 {
-  "projectId": "inner-discovery-98spf",
-  "appId": "1:932109112338:web:2ccfc08d0bc01444d3f4cb",
-  "apiKey": "AIzaSyCET45uDDNt_1ob-TUfXO41yrqXr-7OmgM",
-  "authDomain": "inner-discovery-98spf.firebaseapp.com",
-  "storageBucket": "inner-discovery-98spf.firebasestorage.app",
-  "messagingSenderId": "932109112338",
+  "projectId": "it-care-ptnicec",
+  "appId": "1:585069240500:web:dee95a5bbf9e040bf437e1",
+  "apiKey": "AIzaSyDXCbkNafqaywoYoo0Ww-QPmJI0kHrs5Rs",
+  "authDomain": "it-care-ptnicec.firebaseapp.com",
+  "storageBucket": "it-care-ptnicec.firebasestorage.app",
+  "messagingSenderId": "585069240500",
   "measurementId": "",
-  "oAuthClientId": "932109112338-44ikre97o1phuqs8kptv8lnfgbtd7hh9.apps.googleusercontent.com",
+  "oAuthClientId": "",
   "recaptchaSiteKey": ""
 }
