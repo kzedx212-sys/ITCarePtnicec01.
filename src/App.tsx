@@ -44,17 +44,29 @@ export default function App() {
     void loadSummary();
   }, [loadSummary]);
 
-  // Restore Firebase Google session automatically if present
-  useEffect(() => {
-    const unsubscribe = onAuthStateChanged(auth, (fbUser) => {
-      if (fbUser && !getMemorySessionToken()) {
-        apiFetch<{ profile: Profile }>('/api/auth/me', { requireAuth: true })
-          .then((res) => setProfile(res.profile))
-          .catch(() => {});
+ // Restore Firebase Google session automatically
+useEffect(() => {
+  const unsubscribe = onAuthStateChanged(auth, async (fbUser) => {
+    if (fbUser && !getMemorySessionToken()) {
+      try {
+        await fbUser.getIdToken(true);
+
+        const res = await apiFetch<{ profile: Profile }>(
+          '/api/auth/me',
+          { requireAuth: true }
+        );
+
+        setProfile(res.profile);
+        setActiveView('home');
+
+      } catch (error) {
+        console.error('Google Login Error:', error);
       }
-    });
-    return () => unsubscribe();
-  }, []);
+    }
+  });
+
+  return () => unsubscribe();
+}, []);
 
   const handleNavigate = useCallback((view: AppView) => {
     setActiveView(view);
