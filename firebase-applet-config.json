@@ -1,11 +1,10 @@
+
 {
-  "projectId": "it-care-ptnicec",
-  "appId": "1:585069240500:web:dee95a5bbf9e040bf437e1",
   "apiKey": "AIzaSyDXCbkNafqaywoYooOWw-QPmJI0kHrs5Rs",
   "authDomain": "it-care-ptnicec.firebaseapp.com",
+  "projectId": "it-care-ptnicec",
   "storageBucket": "it-care-ptnicec.firebasestorage.app",
   "messagingSenderId": "585069240500",
-  "measurementId": "",
-  "oAuthClientId": "",
-  "recaptchaSiteKey": ""
+  "appId": "1:585069240500:web:dee95a5bbf9e040bf437e1",
+  "measurementId": "G-QP66MY9HQM"
 }
