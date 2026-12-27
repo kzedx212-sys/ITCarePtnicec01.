@@ -12,7 +12,6 @@ export const createPool = () => {
       host: process.env['SQL_HOST'],
       user: process.env['SQL_USER'],
       password: process.env['SQL_PASSWORD'],
-      password: process.env['SQL_PASSWORD'],
       database: process.env['SQL_DB_NAME'],
       ssl: true,
       max: 5,
